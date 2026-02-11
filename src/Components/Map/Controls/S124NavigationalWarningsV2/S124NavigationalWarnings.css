@@ -1,0 +1,163 @@
+.error_msg{
+    font-size: 12px;
+}
+div.arrowsteper{
+    width: 30%;
+    height: 56px;
+    line-height: 12px;
+    position:relative;
+    text-align:center;
+    line-height: 20px;
+    cursor: pointer;
+    background-color: transparent;
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+}
+div.arrowsteper:nth-child(1){
+     background-image: url('data:image/svg+xml,<svg width="195" height="60" viewBox="0 0 195 60" fill="none" xmlns="http://www.w3.org/2000/svg"><g filter="url(%23filter0_d_621_497)"><mask id="path-1-inside-1_621_497" fill="white"><path fill-rule="evenodd" clip-rule="evenodd" d="M2 5C2 2.79086 3.79086 1 6 1H174.679C176.114 1 177.44 1.76914 178.152 3.01544L191.866 27.0154C192.569 28.2452 192.569 29.7548 191.866 30.9846L178.152 54.9846C177.44 56.2309 176.114 57 174.679 57H6C3.79086 57 2 55.2091 2 53V5Z"/></mask><path fill-rule="evenodd" clip-rule="evenodd" d="M2 5C2 2.79086 3.79086 1 6 1H174.679C176.114 1 177.44 1.76914 178.152 3.01544L191.866 27.0154C192.569 28.2452 192.569 29.7548 191.866 30.9846L178.152 54.9846C177.44 56.2309 176.114 57 174.679 57H6C3.79086 57 2 55.2091 2 53V5Z" fill="white"/><path d="M191.866 27.0154L192.734 26.5193L192.734 26.5193L191.866 27.0154ZM191.866 30.9846L192.734 31.4807L192.734 31.4807L191.866 30.9846ZM178.152 54.9846L179.02 55.4807L178.152 54.9846ZM178.152 3.01544L179.02 2.51931L178.152 3.01544ZM174.679 0H6V2H174.679V0ZM177.283 3.51158L190.998 27.5116L192.734 26.5193L179.02 2.51931L177.283 3.51158ZM190.998 27.5116C191.525 28.4339 191.525 29.5661 190.998 30.4884L192.734 31.4807C193.613 29.9435 193.613 28.0565 192.734 26.5193L190.998 27.5116ZM190.998 30.4884L177.283 54.4884L179.02 55.4807L192.734 31.4807L190.998 30.4884ZM6 58H174.679V56H6V58ZM1 5V53H3V5H1ZM177.283 54.4884C176.749 55.4231 175.755 56 174.679 56V58C176.473 58 178.13 57.0386 179.02 55.4807L177.283 54.4884ZM6 0C3.23857 0 1 2.23858 1 5H3C3 3.34315 4.34314 2 6 2V0ZM6 56C4.34315 56 3 54.6569 3 53H1C1 55.7614 3.23858 58 6 58V56ZM174.679 2C175.755 2 176.749 2.57686 177.283 3.51158L179.02 2.51931C178.13 0.961431 176.473 0 174.679 0V2Z" fill="%23C1C9D2" mask="url(%23path-1-inside-1_621_497)"/></g><defs><filter id="filter0_d_621_497" x="0" y="0" width="194.393" height="60" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/><feOffset dy="1"/><feGaussianBlur stdDeviation="1"/><feColorMatrix type="matrix" values="0 0 0 0 0.215686 0 0 0 0 0.254902 0 0 0 0 0.317647 0 0 0 0.08 0"/><feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_621_497"/><feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_621_497" result="shape"/></filter></defs></svg>');
+}
+div.arrowsteper:nth-child(2){
+    background-image: url('data:image/svg+xml,<svg width="192" height="60" viewBox="0 0 192 60" fill="none" xmlns="http://www.w3.org/2000/svg"><g filter="url(%23filter0_d_621_504)"><mask id="path-1-inside-1_621_504" fill="white"><path fill-rule="evenodd" clip-rule="evenodd" d="M175.485 3.01544C174.773 1.76914 173.448 1 172.012 1H6.22613C3.15484 1 1.22937 4.31793 2.75315 6.98456L14.1994 27.0154C14.9021 28.2452 14.9021 29.7548 14.1994 30.9846L2.75315 51.0154C1.22937 53.6821 3.15483 57 6.22612 57H172.012C173.448 57 174.773 56.2309 175.485 54.9846L189.199 30.9846C189.902 29.7548 189.902 28.2452 189.199 27.0154L175.485 3.01544Z"/></mask><path fill-rule="evenodd" clip-rule="evenodd" d="M175.485 3.01544C174.773 1.76914 173.448 1 172.012 1H6.22613C3.15484 1 1.22937 4.31793 2.75315 6.98456L14.1994 27.0154C14.9021 28.2452 14.9021 29.7548 14.1994 30.9846L2.75315 51.0154C1.22937 53.6821 3.15483 57 6.22612 57H172.012C173.448 57 174.773 56.2309 175.485 54.9846L189.199 30.9846C189.902 29.7548 189.902 28.2452 189.199 27.0154L175.485 3.01544Z" fill="white"/><path d="M14.1994 27.0154L13.3311 27.5116L13.3311 27.5116L14.1994 27.0154ZM14.1994 30.9846L13.3311 30.4884L13.3311 30.4884L14.1994 30.9846ZM189.199 30.9846L190.068 31.4807L190.068 31.4807L189.199 30.9846ZM189.199 27.0154L190.068 26.5193L190.068 26.5193L189.199 27.0154ZM175.485 3.01544L176.353 2.51931L175.485 3.01544ZM175.485 54.9846L176.353 55.4807L175.485 54.9846ZM6.22613 2H172.012V0H6.22613V2ZM15.0676 26.5193L3.6214 6.48842L1.88491 7.4807L13.3311 27.5116L15.0676 26.5193ZM15.0676 31.4807C15.946 29.9435 15.946 28.0565 15.0676 26.5193L13.3311 27.5116C13.8582 28.4339 13.8582 29.5661 13.3311 30.4884L15.0676 31.4807ZM3.6214 51.5116L15.0676 31.4807L13.3311 30.4884L1.88491 50.5193L3.6214 51.5116ZM172.012 56H6.22612V58H172.012V56ZM188.331 30.4884L174.617 54.4884L176.353 55.4807L190.068 31.4807L188.331 30.4884ZM188.331 27.5116C188.858 28.4339 188.858 29.5661 188.331 30.4884L190.068 31.4807C190.946 29.9435 190.946 28.0565 190.068 26.5193L188.331 27.5116ZM174.617 3.51158L188.331 27.5116L190.068 26.5193L176.353 2.51931L174.617 3.51158ZM1.88491 50.5193C-0.0198216 53.8526 2.387 58 6.22612 58V56C3.92265 56 2.47856 53.5116 3.6214 51.5116L1.88491 50.5193ZM172.012 2C173.089 2 174.083 2.57686 174.617 3.51158L176.353 2.51931C175.463 0.96143 173.806 0 172.012 0V2ZM172.012 58C173.806 58 175.463 57.0386 176.353 55.4807L174.617 54.4884C174.083 55.4231 173.089 56 172.012 56V58ZM6.22613 0C2.38701 0 -0.0198225 4.14741 1.88491 7.4807L3.6214 6.48842C2.47856 4.48845 3.92266 2 6.22613 2V0Z" fill="%23C1C9D2" mask="url(%23path-1-inside-1_621_504)"/></g><defs><filter id="filter0_d_621_504" x="0.220215" y="0" width="191.506" height="60" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/><feOffset dy="1"/><feGaussianBlur stdDeviation="1"/><feColorMatrix type="matrix" values="0 0 0 0 0.215686 0 0 0 0 0.254902 0 0 0 0 0.317647 0 0 0 0.08 0"/><feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_621_504"/><feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_621_504" result="shape"/></filter></defs></svg>');
+}
+div.arrowsteper:nth-child(3){
+    background-image: url('data:image/svg+xml,<svg width="177" height="60" viewBox="0 0 177 60" fill="none" xmlns="http://www.w3.org/2000/svg"><g filter="url(%23filter0_d_621_188)"><mask id="path-1-inside-1_621_188" fill="white"><path fill-rule="evenodd" clip-rule="evenodd" d="M3.08641 6.98456C1.56262 4.31793 3.48808 1 6.55937 1H170.667C172.876 1 174.667 2.79086 174.667 5V53C174.667 55.2091 172.876 57 170.667 57H6.55938C3.48809 57 1.56262 53.6821 3.08641 51.0154L14.5326 30.9846C15.2353 29.7548 15.2353 28.2452 14.5326 27.0154L3.08641 6.98456Z"/></mask><path fill-rule="evenodd" clip-rule="evenodd" d="M3.08641 6.98456C1.56262 4.31793 3.48808 1 6.55937 1H170.667C172.876 1 174.667 2.79086 174.667 5V53C174.667 55.2091 172.876 57 170.667 57H6.55938C3.48809 57 1.56262 53.6821 3.08641 51.0154L14.5326 30.9846C15.2353 29.7548 15.2353 28.2452 14.5326 27.0154L3.08641 6.98456Z" fill="white"/><path d="M14.5326 30.9846L13.6644 30.4884L13.6644 30.4884L14.5326 30.9846ZM14.5326 27.0154L13.6644 27.5116L13.6644 27.5116L14.5326 27.0154ZM3.08641 51.0154L2.21816 50.5193L3.08641 51.0154ZM3.08641 6.98456L2.21816 7.48069L3.08641 6.98456ZM170.667 0H6.55937V2H170.667V0ZM175.667 53V5H173.667V53H175.667ZM6.55938 58H170.667V56H6.55938V58ZM13.6644 30.4884L2.21816 50.5193L3.95465 51.5116L15.4009 31.4807L13.6644 30.4884ZM13.6644 27.5116C14.1914 28.4339 14.1914 29.5661 13.6644 30.4884L15.4009 31.4807C16.2792 29.9435 16.2793 28.0565 15.4009 26.5193L13.6644 27.5116ZM2.21816 7.48069L13.6644 27.5116L15.4009 26.5193L3.95465 6.48842L2.21816 7.48069ZM6.55938 56C4.25591 56 2.81181 53.5116 3.95465 51.5116L2.21816 50.5193C0.313429 53.8526 2.72027 58 6.55938 58V56ZM173.667 53C173.667 54.6569 172.324 56 170.667 56V58C173.428 58 175.667 55.7614 175.667 53H173.667ZM6.55937 0C2.72026 0 0.31343 4.14741 2.21816 7.48069L3.95465 6.48842C2.81181 4.48844 4.25591 2 6.55937 2V0ZM170.667 2C172.324 2 173.667 3.34315 173.667 5H175.667C175.667 2.23858 173.428 0 170.667 0V2Z" fill="%23C1C9D2" mask="url(%23path-1-inside-1_621_188)"/></g><defs><filter id="filter0_d_621_188" x="0.553467" y="0" width="176.113" height="60" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/><feOffset dy="1"/><feGaussianBlur stdDeviation="1"/><feColorMatrix type="matrix" values="0 0 0 0 0.215686 0 0 0 0 0.254902 0 0 0 0 0.317647 0 0 0 0.08 0"/><feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_621_188"/><feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_621_188" result="shape"/></filter></defs></svg>');
+}
+
+div.arrowsteper.active{
+    color: #3D4EAC !important;
+    background-color: transparent;
+}
+div.arrowsteper:nth-child(1).active{
+    background-image: url('data:image/svg+xml,<svg width="195" height="60" viewBox="0 0 195 60" fill="none" xmlns="http://www.w3.org/2000/svg"><g filter="url(%23filter0_d_621_171)"><mask id="path-1-inside-1_621_171" fill="white"><path fill-rule="evenodd" clip-rule="evenodd" d="M2 5C2 2.79086 3.79086 1 6 1H174.679C176.114 1 177.44 1.76914 178.152 3.01544L191.866 27.0154C192.569 28.2452 192.569 29.7548 191.866 30.9846L178.152 54.9846C177.44 56.2309 176.114 57 174.679 57H6C3.79086 57 2 55.2091 2 53V5Z"/></mask><path fill-rule="evenodd" clip-rule="evenodd" d="M2 5C2 2.79086 3.79086 1 6 1H174.679C176.114 1 177.44 1.76914 178.152 3.01544L191.866 27.0154C192.569 28.2452 192.569 29.7548 191.866 30.9846L178.152 54.9846C177.44 56.2309 176.114 57 174.679 57H6C3.79086 57 2 55.2091 2 53V5Z" fill="%23F5FBFF"/><path d="M191.866 27.0154L192.734 26.5193L192.734 26.5193L191.866 27.0154ZM191.866 30.9846L192.734 31.4807L192.734 31.4807L191.866 30.9846ZM178.152 54.9846L179.02 55.4807L178.152 54.9846ZM178.152 3.01544L179.02 2.51931L178.152 3.01544ZM174.679 0H6V2H174.679V0ZM177.283 3.51158L190.998 27.5116L192.734 26.5193L179.02 2.51931L177.283 3.51158ZM190.998 27.5116C191.525 28.4339 191.525 29.5661 190.998 30.4884L192.734 31.4807C193.613 29.9435 193.613 28.0565 192.734 26.5193L190.998 27.5116ZM190.998 30.4884L177.283 54.4884L179.02 55.4807L192.734 31.4807L190.998 30.4884ZM6 58H174.679V56H6V58ZM1 5V53H3V5H1ZM177.283 54.4884C176.749 55.4231 175.755 56 174.679 56V58C176.473 58 178.13 57.0386 179.02 55.4807L177.283 54.4884ZM6 0C3.23857 0 1 2.23858 1 5H3C3 3.34315 4.34314 2 6 2V0ZM6 56C4.34315 56 3 54.6569 3 53H1C1 55.7614 3.23858 58 6 58V56ZM174.679 2C175.755 2 176.749 2.57686 177.283 3.51158L179.02 2.51931C178.13 0.961431 176.473 0 174.679 0V2Z" fill="%237DABF8" mask="url(%23path-1-inside-1_621_171)"/></g><defs><filter id="filter0_d_621_171" x="0" y="0" width="194.393" height="60" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/><feOffset dy="1"/><feGaussianBlur stdDeviation="1"/><feColorMatrix type="matrix" values="0 0 0 0 0.215686 0 0 0 0 0.254902 0 0 0 0 0.317647 0 0 0 0.08 0"/><feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_621_171"/><feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_621_171" result="shape"/></filter></defs></svg>');
+}
+div.arrowsteper:nth-child(2).active{
+    background-image: url('data:image/svg+xml,<svg width="193" height="60" viewBox="0 0 193 60" fill="none" xmlns="http://www.w3.org/2000/svg"><g filter="url(%23filter0_d_621_939)"><mask id="path-1-inside-1_621_939" fill="white"><path fill-rule="evenodd" clip-rule="evenodd" d="M176.485 3.01544C175.773 1.76914 174.447 1 173.012 1H7.22588C4.15459 1 2.22912 4.31793 3.75291 6.98456L15.1991 27.0154C15.9018 28.2452 15.9018 29.7548 15.1991 30.9846L3.75291 51.0154C2.22912 53.6821 4.15459 57 7.22588 57H173.012C174.447 57 175.773 56.2309 176.485 54.9846L190.199 30.9846C190.902 29.7548 190.902 28.2452 190.199 27.0154L176.485 3.01544Z"/></mask><path fill-rule="evenodd" clip-rule="evenodd" d="M176.485 3.01544C175.773 1.76914 174.447 1 173.012 1H7.22588C4.15459 1 2.22912 4.31793 3.75291 6.98456L15.1991 27.0154C15.9018 28.2452 15.9018 29.7548 15.1991 30.9846L3.75291 51.0154C2.22912 53.6821 4.15459 57 7.22588 57H173.012C174.447 57 175.773 56.2309 176.485 54.9846L190.199 30.9846C190.902 29.7548 190.902 28.2452 190.199 27.0154L176.485 3.01544Z" fill="%23F5FBFF"/><path d="M15.1991 27.0154L14.3309 27.5116L14.3309 27.5116L15.1991 27.0154ZM15.1991 30.9846L14.3309 30.4884L14.3309 30.4884L15.1991 30.9846ZM190.199 30.9846L191.067 31.4807L191.067 31.4807L190.199 30.9846ZM190.199 27.0154L191.067 26.5193L191.067 26.5193L190.199 27.0154ZM176.485 3.01544L177.353 2.51931L176.485 3.01544ZM176.485 54.9846L177.353 55.4807L176.485 54.9846ZM7.22588 2H173.012V0H7.22588V2ZM16.0674 26.5193L4.62115 6.48842L2.88467 7.4807L14.3309 27.5116L16.0674 26.5193ZM16.0674 31.4807C16.9458 29.9435 16.9458 28.0565 16.0674 26.5193L14.3309 27.5116C14.8579 28.4339 14.8579 29.5661 14.3309 30.4884L16.0674 31.4807ZM4.62115 51.5116L16.0674 31.4807L14.3309 30.4884L2.88467 50.5193L4.62115 51.5116ZM173.012 56H7.22588V58H173.012V56ZM189.331 30.4884L175.617 54.4884L177.353 55.4807L191.067 31.4807L189.331 30.4884ZM189.331 27.5116C189.858 28.4339 189.858 29.5661 189.331 30.4884L191.067 31.4807C191.946 29.9435 191.946 28.0565 191.067 26.5193L189.331 27.5116ZM175.617 3.51158L189.331 27.5116L191.067 26.5193L177.353 2.51931L175.617 3.51158ZM2.88467 50.5193C0.979934 53.8526 3.38676 58 7.22588 58V56C4.92241 56 3.47831 53.5116 4.62115 51.5116L2.88467 50.5193ZM173.012 2C174.088 2 175.082 2.57686 175.617 3.51158L177.353 2.51931C176.463 0.96143 174.806 0 173.012 0V2ZM173.012 58C174.806 58 176.463 57.0386 177.353 55.4807L175.617 54.4884C175.082 55.4231 174.088 56 173.012 56V58ZM7.22588 0C3.38677 0 0.979933 4.14741 2.88467 7.4807L4.62115 6.48842C3.47831 4.48845 4.92241 2 7.22588 2V0Z" fill="%237DABF8" mask="url(%23path-1-inside-1_621_939)"/></g><defs><filter id="filter0_d_621_939" x="1.21997" y="0" width="191.506" height="60" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/><feOffset dy="1"/><feGaussianBlur stdDeviation="1"/><feColorMatrix type="matrix" values="0 0 0 0 0.215686 0 0 0 0 0.254902 0 0 0 0 0.317647 0 0 0 0.08 0"/><feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_621_939"/><feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_621_939" result="shape"/></filter></defs></svg>');
+}
+div.arrowsteper:nth-child(3).active{
+    background-image: url('data:image/svg+xml,<svg width="177" height="60" viewBox="0 0 177 60" fill="none" xmlns="http://www.w3.org/2000/svg"><g filter="url(%23filter0_d_621_514)"><mask id="path-1-inside-1_621_514" fill="white"><path fill-rule="evenodd" clip-rule="evenodd" d="M3.08616 6.98456C1.56237 4.31793 3.48784 1 6.55913 1H170.666C172.876 1 174.666 2.79086 174.666 5V53C174.666 55.2091 172.876 57 170.666 57H6.55913C3.48784 57 1.56237 53.6821 3.08616 51.0154L14.5324 30.9846C15.2351 29.7548 15.2351 28.2452 14.5324 27.0154L3.08616 6.98456Z"/></mask><path fill-rule="evenodd" clip-rule="evenodd" d="M3.08616 6.98456C1.56237 4.31793 3.48784 1 6.55913 1H170.666C172.876 1 174.666 2.79086 174.666 5V53C174.666 55.2091 172.876 57 170.666 57H6.55913C3.48784 57 1.56237 53.6821 3.08616 51.0154L14.5324 30.9846C15.2351 29.7548 15.2351 28.2452 14.5324 27.0154L3.08616 6.98456Z" fill="%23F5FBFF"/><path d="M14.5324 30.9846L13.6641 30.4884L13.6641 30.4884L14.5324 30.9846ZM14.5324 27.0154L13.6641 27.5116L13.6641 27.5116L14.5324 27.0154ZM3.08616 51.0154L2.21792 50.5193L3.08616 51.0154ZM3.08616 6.98456L2.21792 7.48069L3.08616 6.98456ZM170.666 0H6.55913V2H170.666V0ZM175.666 53V5H173.666V53H175.666ZM6.55913 58H170.666V56H6.55913V58ZM13.6641 30.4884L2.21792 50.5193L3.9544 51.5116L15.4006 31.4807L13.6641 30.4884ZM13.6641 27.5116C14.1912 28.4339 14.1912 29.5661 13.6641 30.4884L15.4006 31.4807C16.279 29.9435 16.279 28.0565 15.4006 26.5193L13.6641 27.5116ZM2.21792 7.48069L13.6641 27.5116L15.4006 26.5193L3.9544 6.48842L2.21792 7.48069ZM6.55913 56C4.25567 56 2.81156 53.5116 3.9544 51.5116L2.21792 50.5193C0.313185 53.8526 2.72002 58 6.55913 58V56ZM173.666 53C173.666 54.6569 172.323 56 170.666 56V58C173.428 58 175.666 55.7614 175.666 53H173.666ZM6.55913 0C2.72001 0 0.313186 4.14741 2.21792 7.48069L3.9544 6.48842C2.81156 4.48844 4.25566 2 6.55913 2V0ZM170.666 2C172.323 2 173.666 3.34315 173.666 5H175.666C175.666 2.23858 173.428 0 170.666 0V2Z" fill="%237DABF8" mask="url(%23path-1-inside-1_621_514)"/></g><defs><filter id="filter0_d_621_514" x="0.553223" y="0" width="176.113" height="60" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/><feOffset dy="1"/><feGaussianBlur stdDeviation="1"/><feColorMatrix type="matrix" values="0 0 0 0 0.215686 0 0 0 0 0.254902 0 0 0 0 0.317647 0 0 0 0.08 0"/><feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_621_514"/><feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_621_514" result="shape"/></filter></defs></svg>')
+}
+
+#S124NavigationalWarnings> div> svg{
+    position: relative;
+    top:-3px;
+}
+#S124NavigationalWarnings>div>Svg>g{
+    fill: #fff;
+}
+#S124NavigationalWarnings>div>Svg>g:hover{
+    fill: #fff;
+}
+  .featureTable_attr>thead>tr>th {
+    word-break: break-all;
+    width: 3%;
+}
+
+.featureTable_attr>tbody>tr>td {
+    word-break: break-all;
+    width: 3%;
+}
+
+.fixed_header {
+    width: 100%;
+    table-layout: fixed;
+    border-collapse: collapse;
+}
+
+.fixed_header tbody {
+    display: block;
+    width: 100%;
+    overflow-y: scroll;
+    overflow-x: auto;
+    height: auto;
+    min-height: 40px;
+    max-height: 146px;
+}
+
+.fixed_header thead tr,
+.fixed_header tbody tr {
+    display: block;
+}
+
+.fixed_header thead>tr>th,
+.fixed_header tbody>tr>td {
+    padding: 6px;
+    text-align: center;
+    font-size: 14px;
+    vertical-align: middle;
+}
+.paraoverflow{
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    width: 300px;
+    transition: none !important;
+}
+#stepperForm input, select {
+    width: 100%;
+    overflow:hidden; 
+    white-space:nowrap; 
+    text-overflow:ellipsis;
+}
+#stepperForm .form-floating> .form-control, .form-floating>.form-control-plaintext, .form-floating>label{
+    padding-left: .5rem!important;
+    padding-right: .5rem!important;
+}
+#stepperForm .form-floating>.form-control, .form-floating>.form-control-plaintext{
+    line-height: 1.5!important;
+    padding-bottom: 0.525rem !important;
+}
+.form-floating>.form-select{
+    line-height: 1.5!important;
+    padding-bottom: 0.625rem !important;
+    padding-top: 0.625rem !important;
+}
+.form-control.is-valid, .was-validated .form-control:valid{
+    background-position-y: 15% !important;
+}
+.active>.page-link, .page-link.active{
+    background-color: #6c757d!important;
+    color: #fff!important;
+    border-color: #6c757d!important;
+}
+.page-link{
+    color: #555!important;
+}
+.page-link:focus{
+    box-shadow: 0 0 0 0.25rem rgba(65, 65, 65, 0.25)!important;
+}
+.form-floating>.form-select>option{
+    word-break: break-all;
+    width:50%;
+}
+.form-floating>label{
+    width: 100%;
+    color: rgba(var(--bs-body-color-rgb),.65);
+}
+/* Desktops and laptops */
+@media only screen and (min-width : 1200px) {
+    .form-floating>label{
+        width: 90%!important;
+    }
+}
+
+
+/* Add this CSS in your main stylesheet or component-specific stylesheet */
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+/* Firefox */
+input[type=number] {
+  -moz-appearance: textfield;
+}
+.read-only-select {
+    background-color: #e9ecef; /* Light grey background */
+    cursor: not-allowed; /* Show 'not-allowed' cursor */
+    pointer-events: none; /* Disable interaction with the element */
+}
+#stepperForm .form-control.is-invalid, .was-validated .form-control:invalid{
+    background-image: none;
+    padding-right: 12px;
+}

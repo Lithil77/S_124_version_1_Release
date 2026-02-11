@@ -1,0 +1,13 @@
+#productFilterSearch .form-floating> .form-control, .form-floating>.form-control-plaintext, .form-floating>label{
+    padding-left: .5rem!important;
+    padding-right: .5rem!important;
+}
+.rbt-close{
+    font-size: 11px!important;
+}
+.tab-content>.active{
+    height: calc(100vh - 100px);
+}
+.rbt-menu.dropdown-menu{
+    max-height: 175px !important;
+}
